@@ -1,0 +1,114 @@
+name: "3Track v3.3 스캔 (15분 FAST · 매시 FULL)"
+
+on:
+  schedule:
+    # FAST — 15분마다(매시 05·20·35·50분): 관심종목 + 코인 $5M+ 전부 (약 30~60초)
+    - cron: "5-59/15 * * * *"
+    # FULL — 매시 정각: 전 시장 동적 스크리닝(코인 $5M+ · 국장 252+ + 네이버 랭킹 · 미장 $100M+ 스크리너)
+    - cron: "0 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "스캔 모드 — fast: 관심종목+코인 $5M+ / full: 전 시장 동적 스크리닝"
+        type: choice
+        options:
+          - full
+          - fast
+        default: full
+      dry_run:
+        description: "텔레그램 발송 없이 테스트만 (미리보기 로그)"
+        type: boolean
+        default: false
+      force:
+        description: "쿨다운(중복 방지) 무시하고 강제 발송"
+        type: boolean
+        default: false
+
+# 같은 순간 두 실행이 겹치면 순서대로(동시 실행 금지 · 앞 실행이 끝나면 다음 실행)
+concurrency:
+  group: "3track-scan"
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    name: "스캔 · 알림 · 결과 커밋"
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: 저장소 받기
+        uses: actions/checkout@v4
+
+      - name: 파이썬 준비 (표준 라이브러리만 사용)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 스캔 모드 결정 (schedule → FAST/FULL · 수동 → 선택값)
+        id: pick
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODE="${{ inputs.mode }}"
+          elif [ "${{ github.event.schedule }}" = "0 * * * *" ]; then
+            MODE="full"
+          else
+            MODE="fast"
+          fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "선택된 스캔 모드: $MODE"
+
+      - name: 스캔 실행 (scanner/scan.py --mode ${{ steps.pick.outputs.mode }})
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          ARGS="--mode ${{ steps.pick.outputs.mode }}"
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          echo "python3 scanner/scan.py $ARGS"
+          python3 scanner/scan.py $ARGS
+
+      - name: 결과 커밋 (web/data/latest.json · latest_full.json · state/alerted.json)
+        if: always()
+        run: |
+          git config user.name "3track-scanner"
+          git config user.email "actions@users.noreply.github.com"
+          git add web/data/latest.json web/data/latest_full.json state/alerted.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "커밋할 변경 없음"
+            exit 0
+          fi
+          git commit -m "chore(3track): ${{ steps.pick.outputs.mode }} scan $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+  deploy-pages:
+    name: "GitHub Pages 배포 (web/ → 사이트)"
+    needs: scan
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 저장소 받기 (방금 커밋된 최신 결과 포함)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: "GitHub Pages 설정 (Settings → Pages → Source: GitHub Actions 필요)"
+        uses: actions/configure-pages@v5
+
+      - name: 웹앱(web/) 업로드
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+
+      - name: 배포
+        id: deployment
+        uses: actions/deploy-pages@v4

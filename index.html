@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090c12">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="3Track">
+<meta name="description" content="3Track v3.3 — 전 시장 동적 스캔(코인 $5M+ · 국장 252+ · 미장 $100M+) 0.705 OTE / BB하단 A+ 신호 스캐너">
+<title>3Track v3.3</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="top-title">
+      <h1>3Track <span class="ver">v3.3</span></h1>
+      <p class="stamp" id="stamp">불러오는 중…</p>
+      <p class="scan-meta" id="scanMeta">스캔 정보 불러오는 중…</p>
+    </div>
+    <button class="icon-btn" id="refreshBtn" type="button" aria-label="새로고침" title="새로고침">↻</button>
+  </header>
+
+  <div class="banner" id="banner" hidden></div>
+
+  <div class="legend" aria-hidden="true">
+    <span><i class="dot blue"></i>종목</span>
+    <span class="bar">|</span>
+    <span><i class="dot red"></i>현재가</span>
+    <span class="bar">|</span>
+    <span><i class="dot green"></i>0.705</span>
+  </div>
+
+  <nav class="tabs" id="marketTabs" role="tablist" aria-label="시장 선택">
+    <button class="tab active" data-market="all" type="button" role="tab" aria-selected="true">전체</button>
+    <button class="tab" data-market="crypto" type="button" role="tab" aria-selected="false">코인</button>
+    <button class="tab" data-market="krx" type="button" role="tab" aria-selected="false">국장</button>
+    <button class="tab" data-market="us" type="button" role="tab" aria-selected="false">미장</button>
+  </nav>
+
+  <div class="toolbar">
+    <input id="search" class="search" type="search" placeholder="종목·티커·섹터 검색" autocomplete="off" enterkeyhint="search" aria-label="종목 검색">
+    <div class="chips">
+      <button id="candBtn" class="chip on" type="button" aria-pressed="true">🔥 후보만 (ON)</button>
+      <button id="aplusBtn" class="chip" type="button" aria-pressed="false">⭐ BB하단 A+</button>
+      <button id="presetBtn" class="chip" type="button" aria-pressed="false">🎯 +7% / -3.5%</button>
+      <button id="editBtn" class="chip" type="button" aria-pressed="false">✏️ 편집</button>
+    </div>
+  </div>
+
+  <section id="editPanel" class="edit-panel" hidden aria-label="관심종목 편집">
+    <form id="addForm" class="add-form">
+      <div class="add-row">
+        <select id="addMarket" aria-label="시장">
+          <option value="krx">국장</option>
+          <option value="us">미장</option>
+          <option value="crypto">코인</option>
+        </select>
+        <input id="addSymbol" placeholder="티커 (005930.KS · NVDA · DOGEUSDT)" required autocapitalize="characters" autocomplete="off">
+      </div>
+      <div class="add-row">
+        <input id="addName" placeholder="표시 이름 (선택)" autocomplete="off">
+        <input id="addNote" placeholder="⚠ 주의 메모 (블록딜·실적 등)" autocomplete="off">
+      </div>
+      <button class="btn" type="submit">＋ 관심종목 추가</button>
+    </form>
+    <p class="hint" id="pendingHint" hidden></p>
+    <div class="io-row">
+      <button id="exportBtn" class="btn ghost" type="button">⬇ watchlist.json 내보내기</button>
+      <label class="btn ghost file-btn">⬆ 가져오기<input id="importFile" type="file" accept=".json,application/json"></label>
+    </div>
+    <p class="hint">
+      v3.3은 <strong>전 시장을 매시간 동적으로 스캔</strong>하므로 관심종목이 아닌 종목도 후보로 자동 발굴됩니다.
+      관심종목은 <strong>유동성 필터와 무관하게 항상 스캔·알림 대상</strong>이 되고, <strong>★ 관심종목</strong> 배지로 구분됩니다.
+      종목 추가·제거·메모·알림(🔔/🔕)은 이 기기에 먼저 저장됩니다.
+      <strong>내보내기</strong>로 받은 <code>watchlist.json</code>을 GitHub 저장소의 <code>config/watchlist.json</code>에 덮어쓰면(Add file → Upload files) 다음 스캔부터 서버 관심종목·텔레그램 알림에도 반영됩니다.
+    </p>
+  </section>
+
+  <div id="marketNotes" class="market-notes"></div>
+
+  <main id="list" class="list" aria-live="polite"></main>
+  <div id="empty" class="empty" hidden>조건에 맞는 종목이 없습니다.</div>
+
+  <footer class="foot">
+    <p><strong>분석 알림 · 투자권유 아님 · 자동매매 아님.</strong> 무료 Yahoo 주식 시세는 최대 약 15분 지연될 수 있고, 외인·기관 수급·블록딜 뉴스는 무료 API에 없어 <code>⚠ 주의 메모</code>로 직접 표시합니다.</p>
+    <p><strong>스캔 모드</strong> — <strong>FULL</strong>(매시): 코인 <code>$5M+</code> 무기한 선물 전부 · 국장 252종+네이버 랭킹 · 미장 스크리너 5종+코어 시드에서 달러 거래대금 <code>$100M+</code> · <strong>FAST</strong>(15분): 관심종목 + 코인 <code>$5M+</code> 전부. FAST 중에도 마지막 FULL 발굴 종목은 <code>FULL HH:MM 기준</code> 표시로 함께 보입니다.</p>
+    <p>진입 전 <strong>15M MSS · 1H 종가 마감</strong> 확인. 0.705 = 고점 − 0.705 × (고점 − 저점). 이동평균 기반 표기·필터는 쓰지 않습니다.</p>
+  </footer>
+</div>
+<script src="./app.js"></script>
+</body>
+</html>
