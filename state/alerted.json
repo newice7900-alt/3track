@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T15:51:14+00:00",
+  "updated_at": "2026-12-30T16:44:05+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798639765,
@@ -283,6 +283,96 @@
       "iso": "2026-12-30T15:51:14+00:00",
       "type": "APLUS",
       "symbol": "SNOW"
+    },
+    "AA|2026-12-17|LONG|TOUCH": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "TOUCH",
+      "symbol": "AA"
+    },
+    "FCX|2026-12-17|LONG|TOUCH": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "TOUCH",
+      "symbol": "FCX"
+    },
+    "PIEVERSEUSDT|2026-12-27|LONG|TOUCH": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "TOUCH",
+      "symbol": "PIEVERSEUSDT"
+    },
+    "RIOT|2026-12-18|LONG|TOUCH": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "TOUCH",
+      "symbol": "RIOT"
+    },
+    "WIFUSDT|2026-12-29|LONG|BREAK": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "BREAK",
+      "symbol": "WIFUSDT"
+    },
+    "OPUSDT|2026-12-29|LONG|BREAK": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "BREAK",
+      "symbol": "OPUSDT"
+    },
+    "NEARUSDT|2026-12-29|LONG|BREAK": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "BREAK",
+      "symbol": "NEARUSDT"
+    },
+    "MAGICUSDT|2026-12-29|LONG|BREAK": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "BREAK",
+      "symbol": "MAGICUSDT"
+    },
+    "ZAMAUSDT|2026-12-29|LONG|BREAK": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "BREAK",
+      "symbol": "ZAMAUSDT"
+    },
+    "ACUUSDT|2026-12-29|LONG|BREAK": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "BREAK",
+      "symbol": "ACUUSDT"
+    },
+    "YBUSDT|2026-12-29|LONG|BREAK": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "BREAK",
+      "symbol": "YBUSDT"
+    },
+    "ALNY|2026-12-03|LONG|APLUS": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "APLUS",
+      "symbol": "ALNY"
+    },
+    "ANF|2026-12-16|LONG|APLUS": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "APLUS",
+      "symbol": "ANF"
+    },
+    "PBR-A|2026-12-17|LONG|APLUS": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "APLUS",
+      "symbol": "PBR-A"
+    },
+    "FLUT|2026-12-17|LONG|APLUS": {
+      "ts": 1798649045,
+      "iso": "2026-12-30T16:44:05+00:00",
+      "type": "APLUS",
+      "symbol": "FLUT"
     }
   }
 }
