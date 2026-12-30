@@ -931,6 +931,7 @@ def main(argv=None):
             t["message"] = msg
             t["name"] = row["name"]
             t["market"] = row["market"]
+            t["market_status"] = row.get("market_status")
             t["watchlist"] = bool(row.get("watchlist"))
             t["gap_pct"] = row.get("gap_pct")
             t["suppressed"] = False
@@ -964,6 +965,11 @@ def main(argv=None):
     to_send = []
     for i in priority:
         t = triggers[i]
+        # 국장·미장은 실제 장중("open")일 때만 텔레그램 발송 (주말·휴장일·장 마감 후 차단 · 코인은 24시간 유지)
+        if not args.force and t.get("market") in ("krx", "us") and t.get("market_status") != "open":
+            t["suppressed"] = True
+            previews.append((t, f"휴장/장외({t.get('market_status')}) — 발송 건너뜀"))
+            continue
         prev = items_state.get(t["key"])
         cooled = bool(prev) and not args.force and (now_ts - float(prev.get("ts", 0))) < cooldown_sec
         if cooled:
