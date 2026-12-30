@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T21:37:03+00:00",
+  "updated_at": "2026-12-30T21:42:06+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798639765,
@@ -565,6 +565,30 @@
       "iso": "2026-12-30T21:37:03+00:00",
       "type": "BREAK",
       "symbol": "BIOUSDT"
+    },
+    "BCHUSDT|2026-12-27|SHORT|TOUCH": {
+      "ts": 1798666926,
+      "iso": "2026-12-30T21:42:06+00:00",
+      "type": "TOUCH",
+      "symbol": "BCHUSDT"
+    },
+    "INITUSDT|2026-12-27|SHORT|TOUCH": {
+      "ts": 1798666926,
+      "iso": "2026-12-30T21:42:06+00:00",
+      "type": "TOUCH",
+      "symbol": "INITUSDT"
+    },
+    "FARTCOINUSDT|2026-12-29|SHORT|TOUCH": {
+      "ts": 1798666926,
+      "iso": "2026-12-30T21:42:06+00:00",
+      "type": "TOUCH",
+      "symbol": "FARTCOINUSDT"
+    },
+    "SOXSUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798666926,
+      "iso": "2026-12-30T21:42:06+00:00",
+      "type": "TOUCH",
+      "symbol": "SOXSUSDT"
     }
   }
 }
