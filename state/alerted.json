@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T19:16:16+00:00",
+  "updated_at": "2026-12-30T19:47:52+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798639765,
@@ -511,6 +511,42 @@
       "iso": "2026-12-30T18:45:21+00:00",
       "type": "APLUS",
       "symbol": "SPCX"
+    },
+    "CRCL|2026-12-17|LONG|TOUCH": {
+      "ts": 1798660072,
+      "iso": "2026-12-30T19:47:52+00:00",
+      "type": "TOUCH",
+      "symbol": "CRCL"
+    },
+    "TXN|2026-12-17|LONG|TOUCH": {
+      "ts": 1798660072,
+      "iso": "2026-12-30T19:47:52+00:00",
+      "type": "TOUCH",
+      "symbol": "TXN"
+    },
+    "STLA|2026-12-21|LONG|TOUCH": {
+      "ts": 1798660072,
+      "iso": "2026-12-30T19:47:52+00:00",
+      "type": "TOUCH",
+      "symbol": "STLA"
+    },
+    "PCG|2026-12-14|LONG|APLUS": {
+      "ts": 1798660072,
+      "iso": "2026-12-30T19:47:52+00:00",
+      "type": "APLUS",
+      "symbol": "PCG"
+    },
+    "DKNG|2026-12-17|LONG|APLUS": {
+      "ts": 1798660072,
+      "iso": "2026-12-30T19:47:52+00:00",
+      "type": "APLUS",
+      "symbol": "DKNG"
+    },
+    "ABT|2026-12-30|LONG|LIVE": {
+      "ts": 1798660072,
+      "iso": "2026-12-30T19:47:52+00:00",
+      "type": "LIVE",
+      "symbol": "ABT"
     }
   }
 }
