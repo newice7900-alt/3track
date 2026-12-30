@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T17:40:57+00:00",
+  "updated_at": "2026-12-30T18:14:06+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798639765,
@@ -469,6 +469,30 @@
       "iso": "2026-12-30T17:40:57+00:00",
       "type": "BREAK",
       "symbol": "ICNTUSDT"
+    },
+    "INTC|2026-12-17|LONG|TOUCH": {
+      "ts": 1798654446,
+      "iso": "2026-12-30T18:14:06+00:00",
+      "type": "TOUCH",
+      "symbol": "INTC"
+    },
+    "BASEDUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798654446,
+      "iso": "2026-12-30T18:14:06+00:00",
+      "type": "TOUCH",
+      "symbol": "BASEDUSDT"
+    },
+    "MEMEUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798654446,
+      "iso": "2026-12-30T18:14:06+00:00",
+      "type": "TOUCH",
+      "symbol": "MEMEUSDT"
+    },
+    "INTCUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798654446,
+      "iso": "2026-12-30T18:14:06+00:00",
+      "type": "TOUCH",
+      "symbol": "INTCUSDT"
     }
   }
 }
