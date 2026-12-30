@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T17:29:36+00:00",
+  "updated_at": "2026-12-30T17:40:57+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798639765,
@@ -379,6 +379,96 @@
       "iso": "2026-12-30T16:48:58+00:00",
       "type": "TOUCH",
       "symbol": "AMDUSDT"
+    },
+    "TSLA|2026-12-18|LONG|TOUCH": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "TOUCH",
+      "symbol": "TSLA"
+    },
+    "XMRUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "TOUCH",
+      "symbol": "XMRUSDT"
+    },
+    "COWUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "TOUCH",
+      "symbol": "COWUSDT"
+    },
+    "ICPUSDT|2026-12-27|SHORT|TOUCH": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "TOUCH",
+      "symbol": "ICPUSDT"
+    },
+    "BANKUSDT|2026-12-27|LONG|TOUCH": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "TOUCH",
+      "symbol": "BANKUSDT"
+    },
+    "CRWVUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "TOUCH",
+      "symbol": "CRWVUSDT"
+    },
+    "CETUSUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "TOUCH",
+      "symbol": "CETUSUSDT"
+    },
+    "SUPERUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "TOUCH",
+      "symbol": "SUPERUSDT"
+    },
+    "PLAYSOUTUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "TOUCH",
+      "symbol": "PLAYSOUTUSDT"
+    },
+    "CLOUSDT|2026-12-27|LONG|TOUCH": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "TOUCH",
+      "symbol": "CLOUSDT"
+    },
+    "TAOUSDT|2026-12-27|SHORT|TOUCH": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "TOUCH",
+      "symbol": "TAOUSDT"
+    },
+    "REDUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "TOUCH",
+      "symbol": "REDUSDT"
+    },
+    "BANANAUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "TOUCH",
+      "symbol": "BANANAUSDT"
+    },
+    "PENGUUSDT|2026-12-29|LONG|BREAK": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "BREAK",
+      "symbol": "PENGUUSDT"
+    },
+    "ICNTUSDT|2026-12-29|LONG|BREAK": {
+      "ts": 1798652457,
+      "iso": "2026-12-30T17:40:57+00:00",
+      "type": "BREAK",
+      "symbol": "ICNTUSDT"
     }
   }
 }
