@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T18:42:06+00:00",
+  "updated_at": "2026-12-31T19:09:37+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -447,8 +447,8 @@
       "symbol": "TAOUSDT"
     },
     "REDUSDT|2026-12-29|LONG|TOUCH": {
-      "ts": 1798652457,
-      "iso": "2026-12-30T17:40:57+00:00",
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
       "type": "TOUCH",
       "symbol": "REDUSDT"
     },
@@ -633,8 +633,8 @@
       "symbol": "ADAUSDT"
     },
     "APTUSDT|2026-12-27|SHORT|TOUCH": {
-      "ts": 1798692104,
-      "iso": "2026-12-31T04:41:44+00:00",
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
       "type": "TOUCH",
       "symbol": "APTUSDT"
     },
@@ -753,14 +753,14 @@
       "symbol": "TURBOUSDT"
     },
     "ATOMUSDT|2026-12-28|LONG|TOUCH": {
-      "ts": 1798700428,
-      "iso": "2026-12-31T07:00:28+00:00",
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
       "type": "TOUCH",
       "symbol": "ATOMUSDT"
     },
     "MINAUSDT|2026-12-28|LONG|TOUCH": {
-      "ts": 1798700428,
-      "iso": "2026-12-31T07:00:28+00:00",
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
       "type": "TOUCH",
       "symbol": "MINAUSDT"
     },
@@ -1015,6 +1015,72 @@
       "iso": "2026-12-31T18:42:06+00:00",
       "type": "TOUCH",
       "symbol": "HOOD"
+    },
+    "AEROUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
+      "type": "TOUCH",
+      "symbol": "AEROUSDT"
+    },
+    "LDOUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
+      "type": "TOUCH",
+      "symbol": "LDOUSDT"
+    },
+    "XAUTUSDT|2026-12-27|SHORT|TOUCH": {
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
+      "type": "TOUCH",
+      "symbol": "XAUTUSDT"
+    },
+    "TRXUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
+      "type": "TOUCH",
+      "symbol": "TRXUSDT"
+    },
+    "PLTRUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
+      "type": "TOUCH",
+      "symbol": "PLTRUSDT"
+    },
+    "MAGMAUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
+      "type": "TOUCH",
+      "symbol": "MAGMAUSDT"
+    },
+    "QNTUSDT|2026-12-29|SHORT|TOUCH": {
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
+      "type": "TOUCH",
+      "symbol": "QNTUSDT"
+    },
+    "AVAXUSDT|2026-12-31|SHORT|TOUCH": {
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
+      "type": "TOUCH",
+      "symbol": "AVAXUSDT"
+    },
+    "ANTUSDT|2026-12-29|SHORT|TOUCH": {
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
+      "type": "TOUCH",
+      "symbol": "ANTUSDT"
+    },
+    "INITUSDT|2026-12-28|SHORT|TOUCH": {
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
+      "type": "TOUCH",
+      "symbol": "INITUSDT"
+    },
+    "LITUSDT|2026-12-27|SHORT|TOUCH": {
+      "ts": 1798744177,
+      "iso": "2026-12-31T19:09:37+00:00",
+      "type": "TOUCH",
+      "symbol": "LITUSDT"
     }
   }
 }
