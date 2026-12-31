@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T01:55:24+00:00",
+  "updated_at": "2026-12-31T02:48:23+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798639765,
@@ -709,6 +709,12 @@
       "iso": "2026-12-31T01:55:24+00:00",
       "type": "BREAK",
       "symbol": "ARKMUSDT"
+    },
+    "DOTUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798685303,
+      "iso": "2026-12-31T02:48:23+00:00",
+      "type": "TOUCH",
+      "symbol": "DOTUSDT"
     }
   }
 }
