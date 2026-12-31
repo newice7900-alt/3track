@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T19:58:38+00:00",
+  "updated_at": "2026-12-31T20:36:45+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -303,8 +303,8 @@
       "symbol": "PIEVERSEUSDT"
     },
     "RIOT|2026-12-18|LONG|TOUCH": {
-      "ts": 1798649045,
-      "iso": "2026-12-30T16:44:05+00:00",
+      "ts": 1798749405,
+      "iso": "2026-12-31T20:36:45+00:00",
       "type": "TOUCH",
       "symbol": "RIOT"
     },
@@ -765,8 +765,8 @@
       "symbol": "MINAUSDT"
     },
     "MMTUSDT|2026-12-28|LONG|TOUCH": {
-      "ts": 1798705377,
-      "iso": "2026-12-31T08:22:57+00:00",
+      "ts": 1798749405,
+      "iso": "2026-12-31T20:36:45+00:00",
       "type": "TOUCH",
       "symbol": "MMTUSDT"
     },
@@ -1087,6 +1087,42 @@
       "iso": "2026-12-31T19:41:34+00:00",
       "type": "LIVE",
       "symbol": "SLS"
+    },
+    "XAUUSDT|2026-12-28|SHORT|TOUCH": {
+      "ts": 1798749405,
+      "iso": "2026-12-31T20:36:45+00:00",
+      "type": "TOUCH",
+      "symbol": "XAUUSDT"
+    },
+    "COLD|2026-12-23|LONG|TOUCH": {
+      "ts": 1798749405,
+      "iso": "2026-12-31T20:36:45+00:00",
+      "type": "TOUCH",
+      "symbol": "COLD"
+    },
+    "PINS|2026-12-17|LONG|TOUCH": {
+      "ts": 1798749405,
+      "iso": "2026-12-31T20:36:45+00:00",
+      "type": "TOUCH",
+      "symbol": "PINS"
+    },
+    "TSLAUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798749405,
+      "iso": "2026-12-31T20:36:45+00:00",
+      "type": "TOUCH",
+      "symbol": "TSLAUSDT"
+    },
+    "OUSDT|2026-12-28|SHORT|TOUCH": {
+      "ts": 1798749405,
+      "iso": "2026-12-31T20:36:45+00:00",
+      "type": "TOUCH",
+      "symbol": "OUSDT"
+    },
+    "AGLT|2026-12-31|LONG|LIVE": {
+      "ts": 1798749405,
+      "iso": "2026-12-31T20:36:45+00:00",
+      "type": "LIVE",
+      "symbol": "AGLT"
     }
   }
 }
