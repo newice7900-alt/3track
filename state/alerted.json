@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T13:56:50+00:00",
+  "updated_at": "2026-12-31T14:27:14+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -805,6 +805,18 @@
       "iso": "2026-12-31T13:56:50+00:00",
       "type": "TOUCH",
       "symbol": "TRIAUSDT"
+    },
+    "XAUUSDT|2026-12-27|SHORT|TOUCH": {
+      "ts": 1798727234,
+      "iso": "2026-12-31T14:27:14+00:00",
+      "type": "TOUCH",
+      "symbol": "XAUUSDT"
+    },
+    "XAGUSDT|2026-12-31|LONG|TOUCH": {
+      "ts": 1798727234,
+      "iso": "2026-12-31T14:27:14+00:00",
+      "type": "TOUCH",
+      "symbol": "XAGUSDT"
     }
   }
 }
