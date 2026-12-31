@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T02:53:20+00:00",
+  "updated_at": "2026-12-31T03:49:44+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798639765,
@@ -99,14 +99,14 @@
       "symbol": "SPCXUSDT"
     },
     "USARUSDT|2026-12-27|LONG|TOUCH": {
-      "ts": 1798642541,
-      "iso": "2026-12-30T14:55:41+00:00",
+      "ts": 1798688984,
+      "iso": "2026-12-31T03:49:44+00:00",
       "type": "TOUCH",
       "symbol": "USARUSDT"
     },
     "PEPEUSDT|2026-12-28|LONG|TOUCH": {
-      "ts": 1798642541,
-      "iso": "2026-12-30T14:55:41+00:00",
+      "ts": 1798688984,
+      "iso": "2026-12-31T03:49:44+00:00",
       "type": "TOUCH",
       "symbol": "PEPEUSDT"
     },
@@ -147,8 +147,8 @@
       "symbol": "DASHUSDT"
     },
     "APRUSDT|2026-12-29|LONG|TOUCH": {
-      "ts": 1798642541,
-      "iso": "2026-12-30T14:55:41+00:00",
+      "ts": 1798688984,
+      "iso": "2026-12-31T03:49:44+00:00",
       "type": "TOUCH",
       "symbol": "APRUSDT"
     },
@@ -715,6 +715,18 @@
       "iso": "2026-12-31T02:48:23+00:00",
       "type": "TOUCH",
       "symbol": "DOTUSDT"
+    },
+    "XAGUSDT|2026-12-27|SHORT|TOUCH": {
+      "ts": 1798688984,
+      "iso": "2026-12-31T03:49:44+00:00",
+      "type": "TOUCH",
+      "symbol": "XAGUSDT"
+    },
+    "XCUUSDT|2026-12-30|LONG|TOUCH": {
+      "ts": 1798688984,
+      "iso": "2026-12-31T03:49:44+00:00",
+      "type": "TOUCH",
+      "symbol": "XCUUSDT"
     }
   }
 }
