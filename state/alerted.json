@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T00:56:32+00:00",
+  "updated_at": "2026-12-31T01:55:24+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798639765,
@@ -643,6 +643,72 @@
       "iso": "2026-12-31T00:56:32+00:00",
       "type": "TOUCH",
       "symbol": "ONDOUSDT"
+    },
+    "ZROUSDT|2026-12-27|SHORT|TOUCH": {
+      "ts": 1798682124,
+      "iso": "2026-12-31T01:55:24+00:00",
+      "type": "TOUCH",
+      "symbol": "ZROUSDT"
+    },
+    "HBARUSDT|2026-12-27|SHORT|TOUCH": {
+      "ts": 1798682124,
+      "iso": "2026-12-31T01:55:24+00:00",
+      "type": "TOUCH",
+      "symbol": "HBARUSDT"
+    },
+    "ARBUSDT|2026-12-27|SHORT|TOUCH": {
+      "ts": 1798682124,
+      "iso": "2026-12-31T01:55:24+00:00",
+      "type": "TOUCH",
+      "symbol": "ARBUSDT"
+    },
+    "BNBUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798682124,
+      "iso": "2026-12-31T01:55:24+00:00",
+      "type": "TOUCH",
+      "symbol": "BNBUSDT"
+    },
+    "BCHUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798682124,
+      "iso": "2026-12-31T01:55:24+00:00",
+      "type": "TOUCH",
+      "symbol": "BCHUSDT"
+    },
+    "ICPUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798682124,
+      "iso": "2026-12-31T01:55:24+00:00",
+      "type": "TOUCH",
+      "symbol": "ICPUSDT"
+    },
+    "INJUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798682124,
+      "iso": "2026-12-31T01:55:24+00:00",
+      "type": "TOUCH",
+      "symbol": "INJUSDT"
+    },
+    "MSTRUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798682124,
+      "iso": "2026-12-31T01:55:24+00:00",
+      "type": "TOUCH",
+      "symbol": "MSTRUSDT"
+    },
+    "ENAUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798682124,
+      "iso": "2026-12-31T01:55:24+00:00",
+      "type": "TOUCH",
+      "symbol": "ENAUSDT"
+    },
+    "PROVEUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798682124,
+      "iso": "2026-12-31T01:55:24+00:00",
+      "type": "TOUCH",
+      "symbol": "PROVEUSDT"
+    },
+    "ARKMUSDT|2026-12-29|LONG|BREAK": {
+      "ts": 1798682124,
+      "iso": "2026-12-31T01:55:24+00:00",
+      "type": "BREAK",
+      "symbol": "ARKMUSDT"
     }
   }
 }
