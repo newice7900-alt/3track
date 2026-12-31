@@ -257,9 +257,9 @@ def _energy_and_badges(row, settings, wc, v515, rsi_v):
     elif energy == "down":
         row["badges"].append({"t": "⚠️ 거래량 감소", "k": "down"})
     if rsi_v is not None:
-        if rsi_v <= 30:
+        if rsi_v <= 25:
             row["badges"].append({"t": f"RSI {rsi_v:.1f} 과매도", "k": "rsi_low"})
-        elif rsi_v >= 70:
+        elif rsi_v >= 75:
             row["badges"].append({"t": f"RSI {rsi_v:.1f} 과열", "k": "rsi_high"})
     return energy
 
