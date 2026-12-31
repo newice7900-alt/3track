@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T15:44:44+00:00",
+  "updated_at": "2026-12-31T16:23:34+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -931,6 +931,60 @@
       "iso": "2026-12-31T15:44:44+00:00",
       "type": "LIVE",
       "symbol": "PAAS"
+    },
+    "RIVERUSDT|2026-12-28|LONG|TOUCH": {
+      "ts": 1798734214,
+      "iso": "2026-12-31T16:23:34+00:00",
+      "type": "TOUCH",
+      "symbol": "RIVERUSDT"
+    },
+    "UVXYUSDT|2026-12-28|SHORT|TOUCH": {
+      "ts": 1798734214,
+      "iso": "2026-12-31T16:23:34+00:00",
+      "type": "TOUCH",
+      "symbol": "UVXYUSDT"
+    },
+    "PROVEUSDT|2026-12-30|LONG|BREAK": {
+      "ts": 1798734214,
+      "iso": "2026-12-31T16:23:34+00:00",
+      "type": "BREAK",
+      "symbol": "PROVEUSDT"
+    },
+    "ATOMUSDT|2026-12-30|LONG|BREAK": {
+      "ts": 1798734214,
+      "iso": "2026-12-31T16:23:34+00:00",
+      "type": "BREAK",
+      "symbol": "ATOMUSDT"
+    },
+    "XAGUSDT|2026-12-30|LONG|BREAK": {
+      "ts": 1798734214,
+      "iso": "2026-12-31T16:23:34+00:00",
+      "type": "BREAK",
+      "symbol": "XAGUSDT"
+    },
+    "TURBOUSDT|2026-12-30|LONG|BREAK": {
+      "ts": 1798734214,
+      "iso": "2026-12-31T16:23:34+00:00",
+      "type": "BREAK",
+      "symbol": "TURBOUSDT"
+    },
+    "MINAUSDT|2026-12-30|LONG|BREAK": {
+      "ts": 1798734214,
+      "iso": "2026-12-31T16:23:34+00:00",
+      "type": "BREAK",
+      "symbol": "MINAUSDT"
+    },
+    "TRIAUSDT|2026-12-30|LONG|BREAK": {
+      "ts": 1798734214,
+      "iso": "2026-12-31T16:23:34+00:00",
+      "type": "BREAK",
+      "symbol": "TRIAUSDT"
+    },
+    "CNPYUSDT|2026-12-30|LONG|BREAK": {
+      "ts": 1798734214,
+      "iso": "2026-12-31T16:23:34+00:00",
+      "type": "BREAK",
+      "symbol": "CNPYUSDT"
     }
   }
 }
