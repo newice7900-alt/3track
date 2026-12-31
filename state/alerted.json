@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T10:47:11+00:00",
+  "updated_at": "2026-12-31T11:20:54+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -793,6 +793,12 @@
       "iso": "2026-12-31T10:47:11+00:00",
       "type": "TOUCH",
       "symbol": "BZUSDT"
+    },
+    "HOMEUSDT|2026-12-27|LONG|TOUCH": {
+      "ts": 1798716054,
+      "iso": "2026-12-31T11:20:54+00:00",
+      "type": "TOUCH",
+      "symbol": "HOMEUSDT"
     }
   }
 }
