@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T10:44:57+00:00",
+  "updated_at": "2027-01-01T11:31:39+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -1165,6 +1165,12 @@
       "iso": "2027-01-01T08:49:15+00:00",
       "type": "TOUCH",
       "symbol": "BNBUSDT"
+    },
+    "SHIBUSDT|2026-12-31|SHORT|TOUCH": {
+      "ts": 1798803099,
+      "iso": "2027-01-01T11:31:39+00:00",
+      "type": "TOUCH",
+      "symbol": "SHIBUSDT"
     }
   }
 }
