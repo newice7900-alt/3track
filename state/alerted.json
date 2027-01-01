@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T22:21:11+00:00",
+  "updated_at": "2027-01-01T22:33:32+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -1267,6 +1267,12 @@
       "iso": "2027-01-01T21:31:58+00:00",
       "type": "TOUCH",
       "symbol": "TIAUSDT"
+    },
+    "INJUSDT|2026-12-31|SHORT|TOUCH": {
+      "ts": 1798842812,
+      "iso": "2027-01-01T22:33:32+00:00",
+      "type": "TOUCH",
+      "symbol": "INJUSDT"
     }
   }
 }
