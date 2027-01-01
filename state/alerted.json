@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T05:42:43+00:00",
+  "updated_at": "2027-01-01T05:56:20+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -1147,6 +1147,12 @@
       "iso": "2027-01-01T04:43:50+00:00",
       "type": "TOUCH",
       "symbol": "OUSDT"
+    },
+    "BICOUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798782980,
+      "iso": "2027-01-01T05:56:20+00:00",
+      "type": "TOUCH",
+      "symbol": "BICOUSDT"
     }
   }
 }
