@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T03:52:32+00:00",
+  "updated_at": "2027-01-01T04:43:50+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -63,8 +63,8 @@
       "symbol": "UNIUSDT"
     },
     "OPUSDT|2026-12-28|LONG|TOUCH": {
-      "ts": 1798639765,
-      "iso": "2026-12-30T14:09:25+00:00",
+      "ts": 1798778630,
+      "iso": "2027-01-01T04:43:50+00:00",
       "type": "TOUCH",
       "symbol": "OPUSDT"
     },
@@ -945,44 +945,44 @@
       "symbol": "UVXYUSDT"
     },
     "PROVEUSDT|2026-12-30|LONG|BREAK": {
-      "ts": 1798734214,
-      "iso": "2026-12-31T16:23:34+00:00",
+      "ts": 1798778630,
+      "iso": "2027-01-01T04:43:50+00:00",
       "type": "BREAK",
       "symbol": "PROVEUSDT"
     },
     "ATOMUSDT|2026-12-30|LONG|BREAK": {
-      "ts": 1798734214,
-      "iso": "2026-12-31T16:23:34+00:00",
+      "ts": 1798778630,
+      "iso": "2027-01-01T04:43:50+00:00",
       "type": "BREAK",
       "symbol": "ATOMUSDT"
     },
     "XAGUSDT|2026-12-30|LONG|BREAK": {
-      "ts": 1798734214,
-      "iso": "2026-12-31T16:23:34+00:00",
+      "ts": 1798778630,
+      "iso": "2027-01-01T04:43:50+00:00",
       "type": "BREAK",
       "symbol": "XAGUSDT"
     },
     "TURBOUSDT|2026-12-30|LONG|BREAK": {
-      "ts": 1798734214,
-      "iso": "2026-12-31T16:23:34+00:00",
+      "ts": 1798778630,
+      "iso": "2027-01-01T04:43:50+00:00",
       "type": "BREAK",
       "symbol": "TURBOUSDT"
     },
     "MINAUSDT|2026-12-30|LONG|BREAK": {
-      "ts": 1798734214,
-      "iso": "2026-12-31T16:23:34+00:00",
+      "ts": 1798778630,
+      "iso": "2027-01-01T04:43:50+00:00",
       "type": "BREAK",
       "symbol": "MINAUSDT"
     },
     "TRIAUSDT|2026-12-30|LONG|BREAK": {
-      "ts": 1798734214,
-      "iso": "2026-12-31T16:23:34+00:00",
+      "ts": 1798778630,
+      "iso": "2027-01-01T04:43:50+00:00",
       "type": "BREAK",
       "symbol": "TRIAUSDT"
     },
     "CNPYUSDT|2026-12-30|LONG|BREAK": {
-      "ts": 1798734214,
-      "iso": "2026-12-31T16:23:34+00:00",
+      "ts": 1798778630,
+      "iso": "2027-01-01T04:43:50+00:00",
       "type": "BREAK",
       "symbol": "CNPYUSDT"
     },
@@ -1135,6 +1135,18 @@
       "iso": "2027-01-01T00:20:59+00:00",
       "type": "TOUCH",
       "symbol": "VVVUSDT"
+    },
+    "BTCUSDT|2026-12-30|LONG|TOUCH": {
+      "ts": 1798778630,
+      "iso": "2027-01-01T04:43:50+00:00",
+      "type": "TOUCH",
+      "symbol": "BTCUSDT"
+    },
+    "OUSDT|2026-12-29|SHORT|TOUCH": {
+      "ts": 1798778630,
+      "iso": "2027-01-01T04:43:50+00:00",
+      "type": "TOUCH",
+      "symbol": "OUSDT"
     }
   }
 }
