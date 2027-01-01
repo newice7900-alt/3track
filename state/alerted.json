@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T20:58:32+00:00",
+  "updated_at": "2027-01-01T21:31:58+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -1243,6 +1243,30 @@
       "iso": "2027-01-01T20:34:45+00:00",
       "type": "TOUCH",
       "symbol": "QUANTUSDT"
+    },
+    "ETHUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798839118,
+      "iso": "2027-01-01T21:31:58+00:00",
+      "type": "TOUCH",
+      "symbol": "ETHUSDT"
+    },
+    "FILUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798839118,
+      "iso": "2027-01-01T21:31:58+00:00",
+      "type": "TOUCH",
+      "symbol": "FILUSDT"
+    },
+    "UNIUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798839118,
+      "iso": "2027-01-01T21:31:58+00:00",
+      "type": "TOUCH",
+      "symbol": "UNIUSDT"
+    },
+    "TIAUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798839118,
+      "iso": "2027-01-01T21:31:58+00:00",
+      "type": "TOUCH",
+      "symbol": "TIAUSDT"
     }
   }
 }
