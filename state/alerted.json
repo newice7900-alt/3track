@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T02:48:16+00:00",
+  "updated_at": "2027-01-02T03:31:38+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -1309,6 +1309,12 @@
       "iso": "2027-01-02T00:50:38+00:00",
       "type": "TOUCH",
       "symbol": "PENGUUSDT"
+    },
+    "TSLAUSDT|2026-12-30|LONG|TOUCH": {
+      "ts": 1798860698,
+      "iso": "2027-01-02T03:31:38+00:00",
+      "type": "TOUCH",
+      "symbol": "TSLAUSDT"
     }
   }
 }
