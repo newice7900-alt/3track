@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T23:52:10+00:00",
+  "updated_at": "2027-01-02T00:50:38+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -1297,6 +1297,18 @@
       "iso": "2027-01-01T23:08:44+00:00",
       "type": "TOUCH",
       "symbol": "DOTUSDT"
+    },
+    "VVVUSDT|2026-12-31|LONG|TOUCH": {
+      "ts": 1798851038,
+      "iso": "2027-01-02T00:50:38+00:00",
+      "type": "TOUCH",
+      "symbol": "VVVUSDT"
+    },
+    "PENGUUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798851038,
+      "iso": "2027-01-02T00:50:38+00:00",
+      "type": "TOUCH",
+      "symbol": "PENGUUSDT"
     }
   }
 }
