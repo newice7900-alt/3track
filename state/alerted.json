@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T12:09:43+00:00",
+  "updated_at": "2027-01-02T12:40:43+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -1203,20 +1203,20 @@
       "symbol": "ENJUSDT"
     },
     "CASHCATUSDT|2026-12-31|LONG|BREAK": {
-      "ts": 1798820625,
-      "iso": "2027-01-01T16:23:45+00:00",
+      "ts": 1798893643,
+      "iso": "2027-01-02T12:40:43+00:00",
       "type": "BREAK",
       "symbol": "CASHCATUSDT"
     },
     "FARTCOINUSDT|2026-12-31|LONG|BREAK": {
-      "ts": 1798820625,
-      "iso": "2027-01-01T16:23:45+00:00",
+      "ts": 1798893643,
+      "iso": "2027-01-02T12:40:43+00:00",
       "type": "BREAK",
       "symbol": "FARTCOINUSDT"
     },
     "BICOUSDT|2026-12-31|LONG|BREAK": {
-      "ts": 1798820625,
-      "iso": "2027-01-01T16:23:45+00:00",
+      "ts": 1798893643,
+      "iso": "2027-01-02T12:40:43+00:00",
       "type": "BREAK",
       "symbol": "BICOUSDT"
     },
@@ -1275,14 +1275,14 @@
       "symbol": "INJUSDT"
     },
     "PUMPUSDT|2026-12-29|LONG|TOUCH": {
-      "ts": 1798844924,
-      "iso": "2027-01-01T23:08:44+00:00",
+      "ts": 1798893643,
+      "iso": "2027-01-02T12:40:43+00:00",
       "type": "TOUCH",
       "symbol": "PUMPUSDT"
     },
     "OKBUSDT|2026-12-29|LONG|TOUCH": {
-      "ts": 1798844924,
-      "iso": "2027-01-01T23:08:44+00:00",
+      "ts": 1798893643,
+      "iso": "2027-01-02T12:40:43+00:00",
       "type": "TOUCH",
       "symbol": "OKBUSDT"
     },
