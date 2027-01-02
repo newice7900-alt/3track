@@ -9,6 +9,7 @@
     "coin_swing_len": 24,
     "sl_invalidate_pct": 5.0,
     "cooldown_hours": 12,
+    "once_per_key": false,
     "touch_band_pct": 1.0,
     "default_preset": "7/3.5",
     "presets": {
