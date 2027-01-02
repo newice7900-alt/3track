@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T15:18:37+00:00",
+  "updated_at": "2027-01-02T15:30:33+00:00",
   "items": {
     "042700.KS|2026-12-16|LONG|TOUCH": {
       "ts": 1798692104,
@@ -1339,6 +1339,12 @@
       "iso": "2027-01-02T07:50:05+00:00",
       "type": "TOUCH",
       "symbol": "ZECUSDT"
+    },
+    "CNPYUSDT|2026-12-29|LONG|TOUCH": {
+      "ts": 1798903833,
+      "iso": "2027-01-02T15:30:33+00:00",
+      "type": "TOUCH",
+      "symbol": "CNPYUSDT"
     }
   }
 }
